@@ -1,0 +1,40 @@
+# RentalHub - Node.js Dependencies
+# This file lists the main production dependencies for the project.
+# For a complete dependency list, see package.json files in root, frontend, and backend directories.
+
+# Core Dependencies
+# =================
+
+# Frontend Dependencies
+react==18.2.0
+react-dom==18.2.0
+react-router-dom==6.30.1
+axios==1.11.0
+react-scripts==5.0.1
+
+# Backend Dependencies
+express==5.1.0
+mongoose==8.17.0
+mongodb==6.18.0
+jsonwebtoken==9.0.2
+bcrypt==6.0.0
+cors==2.8.5
+dotenv==17.2.1
+
+# Development Tools
+# =================
+# Note: This is a Node.js project. Dependencies are managed via package.json files.
+# Install dependencies using:
+#   npm install (in root)
+#   npm install (in frontend/)
+#   npm install (in backend/)
+#
+# For Python projects, use: pip install -r requirements.txt
+# For Node.js projects, use: npm install
+
+# Installation Instructions:
+# 1. Install Node.js (v14 or higher) and npm
+# 2. Run 'npm install' in the root directory
+# 3. Run 'npm install' in the frontend directory
+# 4. Run 'npm install' in the backend directory
+
